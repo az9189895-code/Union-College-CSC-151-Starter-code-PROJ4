@@ -1,0 +1,39 @@
+package proj4;
+
+/**
+ * The ListNode class is more data-specific than the DoublyLinkedList class.  It
+ * details what a single node looks like.  This node has one data field holding
+ * a string along with pointers to the node in front of it and the node behind it.
+ * <p>
+ * This is the only class where I'll let you use public instance variables.
+ *
+ * @author Chris Fernandes
+ * @version 4/28/25
+ */
+public class ListNode <T> {
+    //only your node instance vars can be public
+    public T data;
+    public ListNode<T> next;
+    public ListNode<T> prev;
+
+    /**
+     * non-default constructor
+     *
+     * @param newData int to hold
+     */
+    public ListNode(T newData) {
+        data = newData;
+        next = null;
+        prev = null;
+    }
+
+    /**
+     * get node contents in string form
+     *
+     * @return data in string format
+     */
+    public String toString() {
+        return String.valueOf(data);
+    }
+
+}
